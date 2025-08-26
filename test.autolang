@@ -1,0 +1,9 @@
+define alphabet 'a' 'b' 'c'
+define stack alphabet '1' '2' '3'
+create start state q0
+create state q1
+create accepting state q2
+create state q3
+create state q4
+create accepting state q5
+declare transition q0 'a' '' q2 ''
